@@ -12,7 +12,7 @@ I have created here a series of step that need to be followed to set up the deve
 
 4. Load up Android Studio. 
 
-5. If your previous project opens up go to the **File** menu and click **Close Project**. If it doesn't show your previous project just skip this step.
+5. If your previous project opens up go to the **File > Close Project** so that the current window disappears and a new smaller menu window pops up. If it doesn't show your previous project just skip this step.
 
 6. In the smaller menu that pops up click on **Import Project(Eclipse ADT, Gradle, etc.)** and navigate to your directory/folder that you unziped the **ftc_app-master** into and click on the project and then click on **OK**.
 
