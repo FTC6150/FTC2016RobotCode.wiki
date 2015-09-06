@@ -4,7 +4,7 @@ Welcome to the FTC2016RobotCode wiki!
 
 I have created here a series of step that need to be followed to set up the development environment for this project.
 
-1. Set up Android Studio (look up on the Android Studio site for help).
+1. Set up Android Studio (look up on the Android Studio site for help or click [here](https://developer.android.com/sdk/index.html)).
 
 2. Download the zip file for the robot's new control system from [here](https://github.com/ftctechnh/ftc_app) (the link is on the right side of the page under the menu and it says download ZIP).
 
@@ -16,7 +16,7 @@ I have created here a series of step that need to be followed to set up the deve
 
 6. In the smaller menu that pops up click on **Import Project(Eclipse ADT, Gradle, etc.)** and navigate to your directory/folder that you unziped the **ftc_app-master** into and click on the project and then click on **OK**.
 
-7. Ignore any warnings and alarms as in lead your though how to get rid of them and have a functional project.
+7. Ignore any warnings and alarms you get as I will lead you through how to get rid of them and have a functional project.
 
 8. Now navigate to the **Tools > Android > SDK Manager** and open it up.
 
