@@ -31,4 +31,4 @@ which says **21.1.2** under the **rev** column. Then navigate down to the folder
 
 13. Once the install finishes, restart Android Studio and open up the project again and it should be go to go for some **crazy robot fun**.
 
-Try reading the readme at the bottom of the link [here](https://github.com/ftctechnh/ftc_app) becuase it explain what you are getting from the dowloaded zip file in detail such as tutorials and documentation and PDFs that explain the programming and mechanical changes that are happening this year.
+Try reading the readme at the bottom of the link [here](https://github.com/ftctechnh/ftc_app) because it explain what you are getting from the downloaded zip file in detail such as tutorials and documentation and PDFs that explain the programming and mechanical changes that are happening this year.
